@@ -691,6 +691,7 @@ def execute_notebook_w_pro_test(jdict, true_cache, gen_cache, skip_test=False, t
     true_products, _ = get_true_products(jdict, true_pickledir)
     gen_products, gen_nb = get_test_products(jdict, gen_pickledir)
 
+
     if not skip_test:
         #print("EQUIV TESTING")
         test_results = products_equiv_test(jdict, gen_products, true_products, min_diff_only=min_diff_only)

@@ -116,6 +116,8 @@ We release the benchmark under the [CC BY-SA 4.0](https://creativecommons.org/li
 
 Please use the following citation if you found our work to be useful in your work.
 
+Test auto commit, please ignore.
+
 ```
 @misc{joseph2025astrovisbenchcodebenchmarkscientific,
       title={AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy}, 
